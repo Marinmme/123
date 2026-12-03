@@ -18,6 +18,7 @@ Thành công = bấm nút/kéo thanh trượt trong C4D, mặt nhân vật đổ
 
 ## Quy tắc bắt buộc
 1. **Đọc `MAP.md` trước** khi tìm file hoặc thêm file. Không đoán cấu trúc.
+   Làm chức năng thì đọc `SPEC.md` (làm gì) và `PLAN.md` (đang ở bước nào).
 2. **Đổi cấu trúc thì cập nhật `MAP.md`** ngay trong cùng lần thay đổi
    (thêm/xoá/đổi tên file hoặc thư mục).
 3. **Quyết định quan trọng ghi vào `contexte/decisions.md`**
@@ -26,8 +27,13 @@ Thành công = bấm nút/kéo thanh trượt trong C4D, mặt nhân vật đổ
 5. **Ngôn ngữ:** trao đổi, tài liệu, giao diện plugin bằng **tiếng Việt**.
    Tên biến/hàm/file code dùng chữ không dấu (ASCII) để C4D chạy ổn định.
 6. Không dùng thư viện ngoài; chỉ dùng thứ có sẵn trong C4D R26.
+   Quy tắc code chi tiết: `.claude/rules/c4d-python.md` (tự áp dụng khi sửa `livrables/**/*.pyp`).
+7. **Bí mật:** không bao giờ ghi key, token, mật khẩu vào code, tài liệu hay commit.
+   `.gitignore` chặn file bí mật; hook `.claude/hooks/chan-bi-mat.sh` chặn commit có dấu hiệu bí mật.
+   Bị hook chặn thì không lách: gỡ khỏi stage và báo người dùng.
 
 ## Cách làm việc
+- Mỗi bước theo skill **`/buoc-nho`**; review code bằng agent **`kiem-tra-c4d`** (không có C4D để chạy thử).
 - Làm **từng bước nhỏ**. Mỗi bước: giải thích ngắn → làm → hướng dẫn thử trong C4D.
 - Chờ người dùng báo "ổn" rồi mới làm bước tiếp.
 - **Chỉ commit + push lên GitHub khi người dùng đã test và đồng ý.**

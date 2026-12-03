@@ -1,0 +1,26 @@
+# Bí mật — không bao giờ commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+id_rsa*
+secrets/
+credentials*.json
+
+# Cài đặt Claude riêng từng máy
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# C4D: file backup tự sinh
+*.c4d.bak
+backup/

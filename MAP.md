@@ -11,8 +11,11 @@
 ├── contexte/              Bối cảnh & quyết định
 │   ├── brief.md           Tóm tắt 5 câu trả lời: mục tiêu, người dùng, đầu ra, cách làm, quy tắc
 │   └── decisions.md       Nhật ký quyết định quan trọng
-└── livrables/             Sản phẩm giao (plugin .pyp, hướng dẫn) — chưa có gì
-    └── .gitkeep           Giữ thư mục rỗng trong git
+└── livrables/             Sản phẩm giao — thêm thư mục này vào Plugins của C4D
+    ├── .gitkeep           Giữ thư mục trong git
+    ├── HUONG_DAN.md       Hướng dẫn cài + dùng plugin (tiếng Việt)
+    └── BieuCamMat/        Plugin
+        └── bieucam.pyp    Lệnh "Tạo Pose Morph": gắn tag + 3 pose Cười/Buồn/Giận
 ```
 
 ## Tìm nhanh
@@ -21,4 +24,5 @@
 | Quy tắc, cách làm | `CLAUDE.md` |
 | Yêu cầu gốc của dự án | `contexte/brief.md` |
 | Vì sao chọn cách này | `contexte/decisions.md` |
-| Plugin để cài vào C4D | `livrables/` |
+| Plugin để cài vào C4D | `livrables/BieuCamMat/` |
+| Cách cài, cách dùng | `livrables/HUONG_DAN.md` |
